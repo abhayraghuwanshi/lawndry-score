@@ -2382,3 +2382,15 @@
 {"capturedAt":"2026-12-21T11:00:15.707Z","city":"Cape Town","targetDate":"2026-12-22","hasWindow":true,"hangHour":14,"collectHour":17,"avgScore":69}
 {"capturedAt":"2026-12-21T11:00:15.720Z","city":"Sao Paulo","targetDate":"2026-12-22","hasWindow":true,"hangHour":8,"collectHour":11,"avgScore":73}
 {"capturedAt":"2026-12-21T11:00:15.796Z","city":"Berlin","targetDate":"2026-12-22","hasWindow":false,"hangHour":null,"collectHour":null,"avgScore":0}
+{"capturedAt":"2026-12-22T10:37:52.840Z","city":"Delhi","targetDate":"2026-12-23","hasWindow":false,"hangHour":null,"collectHour":null,"avgScore":0}
+{"capturedAt":"2026-12-22T10:37:52.852Z","city":"Mumbai","targetDate":"2026-12-23","hasWindow":true,"hangHour":6,"collectHour":9,"avgScore":70}
+{"capturedAt":"2026-12-22T10:37:52.870Z","city":"Sydney","targetDate":"2026-12-23","hasWindow":true,"hangHour":6,"collectHour":9,"avgScore":79}
+{"capturedAt":"2026-12-22T10:37:52.885Z","city":"Singapore","targetDate":"2026-12-23","hasWindow":false,"hangHour":null,"collectHour":null,"avgScore":0}
+{"capturedAt":"2026-12-22T10:37:52.893Z","city":"New York","targetDate":"2026-12-23","hasWindow":false,"hangHour":null,"collectHour":null,"avgScore":0}
+{"capturedAt":"2026-12-22T10:37:52.983Z","city":"Dubai","targetDate":"2026-12-23","hasWindow":true,"hangHour":8,"collectHour":11,"avgScore":75}
+{"capturedAt":"2026-12-22T10:37:52.992Z","city":"London","targetDate":"2026-12-23","hasWindow":false,"hangHour":null,"collectHour":null,"avgScore":0}
+{"capturedAt":"2026-12-22T10:37:53.003Z","city":"Cape Town","targetDate":"2026-12-23","hasWindow":true,"hangHour":6,"collectHour":9,"avgScore":79}
+{"capturedAt":"2026-12-22T10:37:53.004Z","city":"Tokyo","targetDate":"2026-12-23","hasWindow":false,"hangHour":null,"collectHour":null,"avgScore":0}
+{"capturedAt":"2026-12-22T10:37:53.017Z","city":"Sao Paulo","targetDate":"2026-12-23","hasWindow":true,"hangHour":8,"collectHour":10,"avgScore":81}
+{"capturedAt":"2026-12-22T10:37:53.022Z","city":"Bangalore","targetDate":"2026-12-23","hasWindow":true,"hangHour":8,"collectHour":11,"avgScore":79}
+{"capturedAt":"2026-12-22T10:37:53.040Z","city":"Berlin","targetDate":"2026-12-23","hasWindow":false,"hangHour":null,"collectHour":null,"avgScore":0}
